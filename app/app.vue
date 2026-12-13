@@ -28,6 +28,13 @@
 <script setup lang="ts">
 const projects = [
   {
+    name: "Snow Duty",
+    description:
+      "A snow cleaning simulator inspired by the real debate in Sofia that clearing the sidewalk is the residents' duty.",
+    image: "/snow-duty.jpg",
+    demo: "https://snow-duty.pages.dev/",
+  },
+  {
     name: "Better Pinterest",
     description:
       "A Chrome extension that turns any Pinterest grid into a fullscreen slide view.",
