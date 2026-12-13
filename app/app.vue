@@ -35,14 +35,6 @@ const projects = [
     demo: "https://snow-duty.pages.dev/",
   },
   {
-    name: "Better Pinterest",
-    description:
-      "A Chrome extension that turns any Pinterest grid into a fullscreen slide view.",
-    image: "/better-pinterest.png",
-    github: "https://github.com/alexander-gekov/better-pinterest",
-    demo: "https://better-pinterest.alexandergekov.com/",
-  },
-  {
     name: "Bookwrap Studio",
     description:
       "Turn a front cover into a print-ready full book wrap.",
@@ -64,6 +56,14 @@ const projects = [
       "A platform to track prices of products from supermarkets.",
     image: "/price-barometer.png",
     demo: "https://prices.alexandergekov.com/",
+  },
+  {
+    name: "Better Pinterest",
+    description:
+      "A Chrome extension that turns any Pinterest grid into a fullscreen slide view.",
+    image: "/better-pinterest.png",
+    github: "https://github.com/alexander-gekov/better-pinterest",
+    demo: "https://better-pinterest.alexandergekov.com/",
   },
   {
     name: "Pawns",
