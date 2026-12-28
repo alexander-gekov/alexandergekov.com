@@ -125,7 +125,7 @@ const projects = [
     description:
       "My own wedding website built with React, Next.js and Framer Motion",
     image: "/wedding-website.png",
-    demo: "https://www.alexandellie.love/en/",
+    demo: "https://alexandellie.vercel.app/en/",
   },
 ];
 
